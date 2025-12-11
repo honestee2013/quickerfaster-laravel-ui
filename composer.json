@@ -1,0 +1,39 @@
+{
+    "name": "quicker-faster/quickerfaster-laravel-ui",
+    "description": "A collection of reusable Livewire components and UI elements for Laravel applications. i find out that some livewire components are reusable in many projects. so i need you to help me to create a php package that i will host on the github so that when i have a new laravel project i can add my package with a command composer require quicker-faster/laravel-ui to installed my package in the new laravel project. then i can run php artisan quickerfaster:install to publish and copy files from my package to the new laravel projects and override some files in the new project where that is necessary. after that i can just drop the livewire component anywhere i want in this project. i want  these reusable livewire components to be encapsulated inside the package so that i will not temper with any of that component if there are  in the new project. so i only want to drop them inside any blade file i want in any new laravel project.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Aminu A Mohammed",
+            "email": "honestee2013@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "laravel/framework": "^10.0",
+        "livewire/livewire": "^3.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "QuickerFaster\\LaravelUI\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "QuickerFaster\\LaravelUI\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "QuickerFaster\\LaravelUI\\Providers\\LaravelUIServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
